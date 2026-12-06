@@ -32,3 +32,12 @@ PostgreSQL
 アプリケーション：処理を依頼する
 DBエンジン：データを処理する
 ストレージ：データを保存する
+
+
+Transit VIF（Transit Virtual Interface）とは、AWS Direct Connectを利用して、AWS Transit Gatewayに接続するための仮想インターフェイスです。
+
+主に、オンプレミスから複数のVPCへプライベート接続したい場合に使用します。
+そもそもVIFとは？
+VIF（Virtual Interface）とは、Direct Connectの物理的な専用回線上に作成する論理的な接続口です。
+
+Direct Connectで物理的な回線を確保した後、AWSのどこに接続するかに応じてVIFを設定します。
