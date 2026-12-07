@@ -1,1 +1,5 @@
+- 既存のADをAWSで利用したい → Directory Service
+- 複数のAWSアカウントへのアクセスを一元管理したい → IAM Identity Center
+- 既存のSAML対応IdPを利用したい → IAM Identity Centerと直接連携
 
+Directory Serviceは汎用的な認証連携サービスではなく、主にActive DirectoryをAWSで利用するためのサービス
