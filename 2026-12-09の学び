@@ -33,3 +33,13 @@ Cache-Control	キャッシュに関する指示を伝える
 HTML部分	　　　　データ本体（ボディ）
 
 Response Headers Policyは、このレスポンスヘッダー部分を制御する機能です。
+
+SAA向けの覚え方
+- 何をキャッシュするか → Cache Policy
+- オリジンに何を渡すか → Origin Request Policy
+- クライアントにどんなヘッダーを返すか → Response Headers Policy
+特に、「アプリケーションを変更せずにHTTPセキュリティヘッダーを追加したい」という要件があれば、Response Headers Policyを候補にしてください。
+
+Response Headers Policy＝CloudFrontがレスポンスを返す際に、HTTPヘッダーを加工する機能。
+
+データ本体を変更する機能ではないという点も覚えておきましょう
