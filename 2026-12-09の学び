@@ -43,3 +43,7 @@ SAA向けの覚え方
 Response Headers Policy＝CloudFrontがレスポンスを返す際に、HTTPヘッダーを加工する機能。
 
 データ本体を変更する機能ではないという点も覚えておきましょう
+
+
+
+OpenSearch Serviceでは、自由記述欄の文章のような非構造化データに対して高速なキーワードおよびフレーズ検索が可能
