@@ -10,3 +10,26 @@
 
 ElastiCache for Redis：さまざまなデータベースやアプリケーションで利用できる汎用的なキャッシュ。
 DAX：DynamoDB専用のキャッシュ
+
+
+
+CloudFront Response Headers Policy（レスポンスヘッダーポリシー）とは、CloudFrontがクライアントにレスポンスを返す際に、HTTPレスポンスヘッダーを追加・変更・削除するための設定です
+そもそもHTTPヘッダーとは？
+HTTP通信では、データ本体だけでなく、データに関する補足情報も送受信しています。この補足情報がHTTPヘッダーです。
+
+例えば、Webサーバーから以下のようなレスポンスが返されます。
+HTTP/1.1 200 OK
+Content-Type: text/html
+Cache-Control: max-age=3600
+
+<html>
+  Hello World
+</html>
+
+
+項目　　　　　　　	役割
+Content-Type	データの種類を伝える
+Cache-Control	キャッシュに関する指示を伝える
+HTML部分	　　　　データ本体（ボディ）
+
+Response Headers Policyは、このレスポンスヘッダー部分を制御する機能です。
