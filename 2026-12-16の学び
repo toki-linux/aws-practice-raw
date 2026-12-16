@@ -12,3 +12,9 @@ Amazon Cognitoで外部IDプロバイダ（IdP）を利用できるのは、Cogn
 この場合、Cognito自身がIdPとして機能しています
 
 
+② 外部IdPを利用する場合
+例えば、Webアプリケーションに「Googleアカウントでログイン」という機能を実装する場合です。
+ユーザーがGoogleアカウントでログイン→Googleでユーザーの本人確認を行う→認証結果をCognitoに連携
+→外部IdPの認証結果を検証（今回はGoogle）。Cognitoトークンを発行→アプリケーションを利用可能
+
+この場合、CognitoはGoogleのパスワードを管理する必要がありません。Googleが本人確認を行い、Cognitoはその認証結果を検証します。
