@@ -36,3 +36,28 @@ Cognitoを使用することでそれぞれ異なる外部IdPとの認証を連�
 Cognitoが認証の窓口を一元化してくれるということ
 
 ここでも疑問？
+それってIAM IdentityCenterでもできるのではないの？なぜCognitoを使う？
+解答
+IAM Identity Centerも、外部IdPとの連携に対応しています。ただし、利用目的が異なります
+
+比較項目	　　　　Cognito	　　　　　　IAM Identity Center
+主な対象	　　　　アプリの利用者	　　　　企業の従業員
+ログイン先	　　　Web・モバイルアプリ	　AWSアカウントや業務アプリなど
+外部IdPとの連携	　可能	　　　　　　　　　　可能
+主な目的	　　　アプリ利用者の認証管理	　従業員のアクセス管理
+
+Cognito：アプリケーションの利用者のための認証基盤
+IAM Identity Center：企業の従業員がAWS環境や業務アプリを利用するための認証・アクセス管理基
+
+つまり、そのアプリを利用するのか管理するのかでCognitoを使うのかIAM IdentityCenterをつかのかが決まる
+なので、本人確認で認証された後Cognitoの場合はトークンを発行されるが、Identitycenterの場合は権限の許可セットが発行される
+
+簡単に
+従業人の場合はIdentityCenter
+アプリ利用者はCognito
+
+まとめ
+Cognitoには、大きく分けて2つの認証方法があります。
+- 内部認証：Cognito自身がユーザー情報を管理し、本人確認を行う。
+- 外部認証：外部IdPに本人確認を任せ、Cognitoがその認証結果を検証する。
+Cognitoは自分自身がIdPになることも、外部IdPとアプリケーションの仲介役になることもできるサービスです
