@@ -18,3 +18,12 @@ A ハッシュ関数を使用している
 
 
 Amazon CloudWatch Container Insightsは、コンテナ環境のメトリクスやログデータを収集するサービスです。Amazon ECS、Amazon EKS、Amazon EC2上のKubernetesで管理されているコンテナに対して、メトリクスやログデータを自動的に収集します
+
+CloudWatch Logsはログを収集・保存するための機能であり、CloudWatch Container Insightsはコンテナ環境の稼働状況やパフォーマンスを把握するための機能です。
+
+CloudWatch Logsは個々のログを確認することが得意ですが、Container Insightsはコンテナ環境全体の状態を把握することが得意です。
+Logs＝何が起こったのかを記録する。
+
+Container Insights＝コンテナ環境で何が起こっているのかを把握する。
+
+このように切り分けると理解しやすい
