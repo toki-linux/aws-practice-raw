@@ -62,3 +62,6 @@ Scan	テーブル全体の走査
 CloudWatch Logs	何が起こったかを記録
 CloudWatch Logs Insights	記録されたログを分析
 Container Insights	コンテナ環境の状態を把握
+
+
+マネージドサービスを利用する場合でも、パーティションキーの選択や監視方法の選択など、システムの要件に合わせた設計は必要になる。
