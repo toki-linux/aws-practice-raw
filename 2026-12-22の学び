@@ -12,3 +12,13 @@ Insightには「洞察」「物事の状態を深く理解する」という意�
 - タスクやPodの稼働数
 - クラスターのリソース使用状況
 取得できる項目は、ECS・EKSや監視設定によって異なる
+
+Container InsightsはCloudWatch Logsの代替ではなく、CloudWatch LogsやMetricsなどを活用して、コンテナ環境の監視を効率化する機能。
+CloudWatchの各機能の違い
+機能	　　　　　　役割
+CloudWatch Logs	ログの収集・保存
+CloudWatch Logs Insights	ログの検索・分析
+CloudWatch Metrics	数値化された監視情報の管理
+CloudWatch Container Insights	コンテナ環境に特化した監視・分析・可視化
+
+CloudWatch Logsだけでも必要な監視の仕組みを自分で構築することは可能だが、Container Insightsを利用することで実装・運用負担を軽減できる。
