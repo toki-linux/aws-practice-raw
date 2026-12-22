@@ -57,11 +57,11 @@ SAA試験向けの重要ポイント
 パーティションキーーデータを分散させる基準
 ハッシュ関数ー保存先の決定に利用する計算の仕組み
 ホットパーティションー特定のパーティションへのアクセス集中
-GetItem・Query	キーを利用したデータ取得
-Scan	テーブル全体の走査
-CloudWatch Logs	何が起こったかを記録
-CloudWatch Logs Insights	記録されたログを分析
-Container Insights	コンテナ環境の状態を把握
+GetItem・Queryーキーを利用したデータ取得
+Scanーテーブル全体の走査
+CloudWatch Logsー何が起こったかを記録
+CloudWatch Logs Insightsー記録されたログを分析
+Container Insightsーコンテナ環境の状態を把握
 
 
 マネージドサービスを利用する場合でも、パーティションキーの選択や監視方法の選択など、システムの要件に合わせた設計は必要になる。
